@@ -1,0 +1,7 @@
+{
+    "name": "Blender Navigation",
+    "author": "Aron",
+    "version": "1.0.2",
+    "description": "Changes the hotkeys in CameraTool",
+    "api": "7.0"
+}
